@@ -1,0 +1,185 @@
+.directory-review {
+  margin-block: 2rem 3rem;
+}
+.directory-review-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.directory-case {
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.directory-case > summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-block: 1.15rem;
+}
+.directory-case > summary::before {
+  content: "+";
+  flex: 0 0 auto;
+}
+.directory-case[open] > summary::before {
+  content: "−";
+}
+.directory-case > summary > span:first-of-type {
+  flex: 1;
+  min-width: 0;
+}
+.directory-case-state {
+  color: var(--muted-foreground);
+  font-size: 0.8rem;
+  flex: 0 0 auto;
+}
+.directory-compared-name {
+  color: var(--muted-foreground);
+}
+.directory-case-content {
+  padding: 0 0 1.5rem;
+}
+.directory-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-block: 1.5rem;
+  gap: 2rem;
+}
+.directory-comparison > div + div {
+  border-left: 1px solid var(--border);
+  padding-left: 2rem;
+}
+.directory-comparison h3 {
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+.directory-review dl {
+  margin-block: 0.75rem;
+  font-size: 0.88rem;
+}
+.directory-review dl > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.45fr) 1fr;
+  gap: 0.75rem;
+  padding-block: 0.2rem;
+}
+.directory-review dt {
+  color: var(--muted-foreground);
+}
+.directory-review dd {
+  margin: 0;
+}
+.directory-person + .directory-person {
+  border-top: 1px solid var(--border);
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+.directory-case-content details summary {
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+.directory-original,
+.directory-history {
+  margin-block: 1rem;
+}
+.directory-history li {
+  margin-block: 1rem;
+}
+.directory-history p {
+  margin-block: 0.3rem;
+}
+.directory-review form {
+  max-width: 48rem;
+  margin-top: 1.75rem;
+}
+.directory-review fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.directory-review legend {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+.directory-review form label {
+  display: grid;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+  font-size: 0.88rem;
+}
+.directory-decisions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+.directory-decisions label {
+  display: flex !important;
+  align-items: center;
+}
+.directory-review input[type="radio"] {
+  accent-color: var(--foreground);
+}
+.directory-review select,
+.directory-review textarea {
+  border: 1px solid var(--border);
+  background: var(--background);
+  color: inherit;
+  border-radius: 0.3rem;
+  padding: 0.5rem 0.65rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.directory-review textarea {
+  resize: vertical;
+}
+.directory-review button[type="submit"] {
+  background: var(--foreground);
+  color: var(--background);
+}
+.directory-review-heading button {
+  background: transparent;
+  color: var(--foreground);
+}
+.dark .directory-review {
+  color-scheme: dark;
+}
+.directory-field {
+  margin-bottom: 1rem;
+}
+.directory-field label {
+  margin-bottom: 0.45rem !important;
+}
+.directory-evidence-fields {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+@media (max-width: 640px) {
+  .directory-case > summary {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .directory-case-state {
+    margin-left: 1rem;
+  }
+  .directory-comparison {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .directory-comparison > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+    padding: 1.5rem 0 0;
+  }
+  .directory-evidence-fields {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

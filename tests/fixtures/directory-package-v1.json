@@ -1,0 +1,42 @@
+{
+  "format": "nichd-directory",
+  "schemaVersion": "1.0",
+  "roleMappingVersion": "nichd-division-role-clusters-v3",
+  "producer": {
+    "name": "appcost",
+    "version": "synthetic-example-1"
+  },
+  "snapshot": {
+    "id": "synthetic-only",
+    "observedAt": "2026-10-30T12:00:00Z",
+    "exportedAt": "2026-10-31T00:00:00Z",
+    "scope": "nichd-current-and-historical",
+    "complete": true
+  },
+  "counts": {
+    "people": 1,
+    "labs": 0,
+    "memberships": 0
+  },
+  "data": {
+    "people": [
+      {
+        "sourceId": "appcost:example",
+        "name": "Alex Example",
+        "username": "example",
+        "identityObservedAt": "2026-10-30T12:00:00Z",
+        "facts": {
+          "roleGroup": {
+            "state": "known",
+            "value": "trainee",
+            "observedAt": "2026-10-30T12:00:00Z",
+            "source": "Synthetic example"
+          }
+        }
+      }
+    ],
+    "labs": [],
+    "memberships": []
+  },
+  "checksum": "47a2983532e8a36fcdfc1ffe689925bb07dfb16ba86aefe3e2ab9def876046ba"
+}

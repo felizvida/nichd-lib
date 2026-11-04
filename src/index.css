@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./styles/shadcn.css";
+@import "@fontsource-variable/geist";
+@import "@fontsource/newsreader/400.css";
+@import "@fontsource/newsreader/500.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: "Geist Variable", sans-serif;
+  --color-sidebar: var(--sidebar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* One token set for the whole interface; App.css reads these. */
+:root {
+  --background: #fafaf8;
+  --foreground: #22283b;
+  --card: #ffffff;
+  --card-foreground: #22283b;
+  --popover: #ffffff;
+  --popover-foreground: #22283b;
+  --primary: #444ba8;
+  --primary-foreground: #ffffff;
+  --secondary: #eeeef6;
+  --secondary-foreground: #3d446d;
+  --accent: #ededf5;
+  --accent-foreground: #343b8c;
+  --muted: #f0f1f3;
+  --muted-foreground: #666c7b;
+  --destructive: #b42318;
+  --border: #e3e4e9;
+  --input: #dedfe7;
+  --ring: #6f76bf;
+  --sidebar: #f2f3f5;
+  --surface: #ffffff;
+  --ink-soft: #555d73;
+  --graph-edge: #929bbc;
+  --graph-grid: #d7dbe6;
+  --error-background: #f8e7e5;
+  --error-border: #d39a96;
+  --error-foreground: #7c3731;
+  --serif: "Newsreader", Georgia, serif;
+  --radius: 0.55rem;
+  --r-1: 6px;
+  --r-2: 10px;
+  --r-3: 16px;
+}
+
+.dark {
+  --background: #161924;
+  --foreground: #e5e7f2;
+  --card: #1d2231;
+  --card-foreground: #e5e7f2;
+  --popover: #1d2231;
+  --popover-foreground: #e5e7f2;
+  --primary: #9ba1f1;
+  --primary-foreground: #161924;
+  --secondary: #2c3149;
+  --secondary-foreground: #dddff3;
+  --accent: #30354d;
+  --accent-foreground: #e0e3ff;
+  --muted: #252a39;
+  --muted-foreground: #adb3c6;
+  --destructive: #ff9e91;
+  --border: #353a4c;
+  --input: #454b63;
+  --ring: #9ba1f1;
+  --sidebar: #1a1f2c;
+  --surface: #1d2231;
+  --ink-soft: #b2b8ce;
+  --graph-edge: #929bbc;
+  --graph-grid: #394057;
+  --error-background: #3a2322;
+  --error-border: #7a3f3a;
+  --error-foreground: #f5b5ae;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}

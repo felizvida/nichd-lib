@@ -1,0 +1,16 @@
+{
+  "title": "<w:pPr><w:pStyle w:val=\"docsum-content\"/><w:spacing w:before=\"0\" w:beforeAutospacing=\"0\" w:after=\"0\" w:afterAutospacing=\"0\"/><w:rPr><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"212121\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/></w:rPr></w:pPr>",
+  "authors": "<w:pPr><w:rPr><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"212121\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/></w:rPr></w:pPr>",
+  "citation": "<w:pPr><w:rPr><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"4D8055\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/></w:rPr></w:pPr>",
+  "pmid": "<w:pPr><w:pStyle w:val=\"email-citation-parts\"/><w:spacing w:before=\"0\" w:beforeAutospacing=\"0\" w:after=\"0\" w:afterAutospacing=\"0\"/><w:rPr><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"4D8055\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/></w:rPr></w:pPr>",
+  "spacer": "<w:p><w:pPr><w:pStyle w:val=\"docsum-content\"/><w:spacing w:before=\"0\" w:beforeAutospacing=\"0\" w:after=\"0\" w:afterAutospacing=\"0\"/><w:rPr><w:rFonts w:asciiTheme=\"minorHAnsi\" w:hAnsiTheme=\"minorHAnsi\" w:cstheme=\"minorHAnsi\"/><w:color w:val=\"4D8055\"/></w:rPr></w:pPr></w:p>",
+  "spacers": [
+    "<w:p><w:pPr><w:pStyle w:val=\"docsum-content\"/><w:spacing w:before=\"0\" w:beforeAutospacing=\"0\" w:after=\"0\" w:afterAutospacing=\"0\"/><w:rPr><w:rFonts w:asciiTheme=\"minorHAnsi\" w:hAnsiTheme=\"minorHAnsi\" w:cstheme=\"minorHAnsi\"/><w:color w:val=\"4D8055\"/></w:rPr></w:pPr></w:p>",
+    "<w:p><w:pPr><w:pStyle w:val=\"email-citation-parts\"/><w:spacing w:before=\"0\" w:beforeAutospacing=\"0\" w:after=\"0\" w:afterAutospacing=\"0\"/><w:rPr><w:rStyle w:val=\"docsum-pmid\"/><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"4D8055\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/></w:rPr></w:pPr></w:p>",
+    "<w:p><w:pPr><w:pStyle w:val=\"email-citation-parts\"/><w:spacing w:before=\"0\" w:beforeAutospacing=\"0\" w:after=\"0\" w:afterAutospacing=\"0\"/><w:rPr><w:rStyle w:val=\"docsum-pmid\"/><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"4D8055\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/></w:rPr></w:pPr></w:p>"
+  ],
+  "titleRun": "<w:rStyle w:val=\"Hyperlink\"/><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/>",
+  "authorRun": "<w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"212121\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/>",
+  "citationRun": "<w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"4D8055\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/>",
+  "pmidRun": "<w:rStyle w:val=\"citation-part\"/><w:rFonts w:ascii=\"Aptos\" w:hAnsi=\"Aptos\"/><w:color w:val=\"4D8055\"/><w:sz w:val=\"27\"/><w:szCs w:val=\"27\"/>"
+}

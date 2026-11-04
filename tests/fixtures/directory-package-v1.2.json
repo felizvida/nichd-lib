@@ -1,0 +1,65 @@
+{
+  "format": "nichd-directory",
+  "schemaVersion": "1.2",
+  "roleMappingVersion": "nichd-division-role-clusters-v3",
+  "producer": {
+    "name": "appcost",
+    "version": "synthetic-example-1"
+  },
+  "snapshot": {
+    "id": "synthetic-complete-guards",
+    "observedAt": "2026-10-30T12:00:00Z",
+    "exportedAt": "2026-10-31T00:00:00Z",
+    "scope": "nichd-current-and-historical",
+    "complete": true,
+    "guardCoverage": "complete-appcost-snapshot"
+  },
+  "counts": {
+    "people": 1,
+    "labs": 0,
+    "memberships": 0,
+    "guards": 2
+  },
+  "data": {
+    "people": [
+      {
+        "sourceId": "appcost:example",
+        "name": "Alex Example",
+        "username": "example",
+        "identityObservedAt": "2026-10-30T12:00:00Z",
+        "facts": {
+          "roleGroup": {
+            "state": "known",
+            "value": "trainee",
+            "observedAt": "2026-10-30T12:00:00Z",
+            "source": "Synthetic example"
+          }
+        },
+        "nedObservedAt": "2026-10-25T00:00:00Z"
+      }
+    ],
+    "labs": [],
+    "memberships": [],
+    "guards": [
+      {
+        "sourceId": "appcost:example",
+        "name": "Alex Example",
+        "canonicalName": "Alex Example",
+        "canonicalConfirmed": true,
+        "username": "example",
+        "observedAt": "2026-10-30T12:00:00Z",
+        "nedObservedAt": "2026-10-25T00:00:00Z"
+      },
+      {
+        "sourceId": "appcost:outside",
+        "name": "Alex Example",
+        "canonicalName": "Alex Example",
+        "canonicalConfirmed": true,
+        "username": "outside",
+        "observedAt": "2026-10-30T12:00:00Z",
+        "nedObservedAt": null
+      }
+    ]
+  },
+  "checksum": "030399736795883ffbc09f4e234d0a643246abe14aab44eae59a356577ef9344"
+}

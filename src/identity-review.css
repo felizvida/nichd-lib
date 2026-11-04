@@ -1,0 +1,34 @@
+.identity-queue {
+  margin-top: 2rem;
+}
+.identity-case {
+  border-top: 1px solid var(--border);
+  padding: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.identity-case summary {
+  cursor: pointer;
+}
+.identity-case label {
+  display: block;
+  margin: 0.75rem 0;
+}
+.identity-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+.identity-actions select,
+.identity-case select {
+  max-width: 100%;
+  border: 1px solid var(--border);
+  background: var(--background);
+  color: inherit;
+  padding: 0.4rem;
+  border-radius: 0.25rem;
+}
+.identity-case select {
+  width: 100%;
+}

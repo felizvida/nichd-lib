@@ -1,0 +1,144 @@
+{
+  "groups": [
+    {
+      "title": "Most citations",
+      "definition": "Synthetic demonstration \u00b7 not institutional metrics",
+      "unit": "citations",
+      "papers": [
+        {
+          "title": "Synthetic research example 1.1",
+          "doi": "10.0000/example-1-1",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 12
+        },
+        {
+          "title": "Synthetic research example 1.2",
+          "doi": "10.0000/example-1-2",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 8
+        },
+        {
+          "title": "Synthetic research example 1.3",
+          "doi": "10.0000/example-1-3",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "title": "Most media mentions",
+      "definition": "Synthetic demonstration \u00b7 not institutional metrics",
+      "unit": "mentions",
+      "papers": [
+        {
+          "title": "Synthetic research example 2.1",
+          "doi": "10.0000/example-2-1",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 12
+        },
+        {
+          "title": "Synthetic research example 2.2",
+          "doi": "10.0000/example-2-2",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 8
+        },
+        {
+          "title": "Synthetic research example 2.3",
+          "doi": "10.0000/example-2-3",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "title": "Most read",
+      "definition": "Synthetic demonstration \u00b7 not institutional metrics",
+      "unit": "uses",
+      "papers": [
+        {
+          "title": "Synthetic research example 3.1",
+          "doi": "10.0000/example-3-1",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 12
+        },
+        {
+          "title": "Synthetic research example 3.2",
+          "doi": "10.0000/example-3-2",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 8
+        },
+        {
+          "title": "Synthetic research example 3.3",
+          "doi": "10.0000/example-3-3",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "title": "Most want to read",
+      "definition": "Synthetic demonstration \u00b7 not institutional metrics",
+      "unit": "readers",
+      "papers": [
+        {
+          "title": "Synthetic research example 4.1",
+          "doi": "10.0000/example-4-1",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 12
+        },
+        {
+          "title": "Synthetic research example 4.2",
+          "doi": "10.0000/example-4-2",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 8
+        },
+        {
+          "title": "Synthetic research example 4.3",
+          "doi": "10.0000/example-4-3",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "title": "Most discussed",
+      "definition": "Synthetic demonstration \u00b7 not institutional metrics",
+      "unit": "mentions",
+      "papers": [
+        {
+          "title": "Synthetic research example 5.1",
+          "doi": "10.0000/example-5-1",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 12
+        },
+        {
+          "title": "Synthetic research example 5.2",
+          "doi": "10.0000/example-5-2",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 8
+        },
+        {
+          "title": "Synthetic research example 5.3",
+          "doi": "10.0000/example-5-3",
+          "journal": "Example Journal",
+          "date": "2026-01-01",
+          "count": 4
+        }
+      ]
+    }
+  ]
+}
