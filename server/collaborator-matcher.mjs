@@ -25,6 +25,7 @@ export function localCollaboratorMatcher(referenceUrl = new URL("./data/collabor
     { readOnly: true },
   );
   db.exec("PRAGMA cache_size=-8192; PRAGMA query_only=ON");
+  const referenceVersion = db.prepare("SELECT version FROM provenance LIMIT 1").get()?.version || "user-supplied";
   const countries = new Map(
     db
       .prepare("SELECT code,record FROM countries")
@@ -83,7 +84,7 @@ export function localCollaboratorMatcher(referenceUrl = new URL("./data/collabor
         countryCode: o.cc,
         registryLocations: o.locations,
         types: o.types,
-        referenceVersion: o.referenceVersion || "user-supplied",
+        referenceVersion: o.referenceVersion || referenceVersion,
         locationMeaning:
           "Registry locations; not a dated author employment or laboratory location",
       };
@@ -160,6 +161,7 @@ export function localCollaboratorMatcher(referenceUrl = new URL("./data/collabor
     const [cc, c] = found[0];
     return {
       status: "country",
+      referenceVersion,
       method: "explicit_reported_country",
       node: {
         id: "country:" + cc,

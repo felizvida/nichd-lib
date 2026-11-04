@@ -1,4 +1,4 @@
-export const COLLABORATOR_RULE = "local-ror-2.14-affiliations-v2";
+export const COLLABORATOR_RULE = "local-ror-affiliations-v2";
 
 // Dirty IDs are durable; readers never need to rescan the publication corpus.
 export function initCollaboratorState(db) {

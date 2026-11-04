@@ -245,7 +245,7 @@ export function collaboratorMap(db) {
       minYear: bounds.lo || 1966,
       maxYear: Math.max(bounds.hi || 2026, new Date().getUTCFullYear()),
       mappedYears,
-      reference: "ROR v2.14",
+      reference: "Operator-supplied ROR v2 reference",
       live: true,
     },
     nodes: [...byId.values()].sort(

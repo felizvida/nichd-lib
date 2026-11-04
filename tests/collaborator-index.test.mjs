@@ -285,3 +285,17 @@ test("missing optional geographic reference is explicit and provides no inferred
     db.close();
   }
 });
+
+test("geographic evidence reports the supplied reference version and joins only that organization version", () => {
+  const db = openDb(":memory:");
+  try {
+    const { id } = upsertWork(db, paper("reference-version", 2026, ["Alpha University"]), "fixture");
+    processCollaboratorChanges(db, { matcher: () => ({ status: "matched", node: alpha, organization: { id: "https://ror.org/example", label: "Alpha University", countryCode: "US", referenceVersion: "synthetic-v2" } }) });
+    db.prepare("INSERT INTO collaborator_organizations VALUES (?,?,?,?,?,?)").run("https://ror.org/example", "other-version", "Different label", "US", "{}", "2026-01-01");
+    const evidence = collaboratorPaperEvidence(db, id, alpha.id);
+    assert.equal(evidence.length, 2);
+    assert.ok(evidence.every(item => item.referenceVersion === "synthetic-v2" && item.organization.label === "Alpha University"));
+  } finally {
+    db.close();
+  }
+});

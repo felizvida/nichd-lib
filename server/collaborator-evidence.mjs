@@ -50,13 +50,14 @@ export function persistCollaboratorMatch(db, result) {
       "INSERT INTO collaborator_organizations VALUES (?,?,?,?,?,?) ON CONFLICT(id,reference_version) DO NOTHING",
     ).run(
       organization.id,
-      "2.14",
+      organization.referenceVersion || "user-supplied",
       organization.label,
       organization.countryCode || null,
       JSON.stringify(organization),
       new Date().toISOString(),
     );
     compact.organizationId = organization.id;
+    compact.referenceVersion = organization.referenceVersion || "user-supplied";
   }
   return compact;
 }
@@ -108,7 +109,7 @@ export function collaboratorPaperEvidence(db, workId, nodeId) {
     return null;
   const rows = db
     .prepare(
-      `SELECT o.author_name,o.affiliation_text,m.status,g.label,g.id organization_id FROM collaborator_affiliation_observations o JOIN collaborator_affiliation_matches m ON m.observation_id=o.id LEFT JOIN collaborator_organizations g ON g.id=m.organization_id AND g.reference_version='2.14' WHERE o.author_list_id=? AND m.rule=? AND m.node_id IS NOT NULL ${nodeId === "nichd" ? "" : "AND m.node_id=?"} ORDER BY o.author_position,o.affiliation_position`,
+      `SELECT o.author_name,o.affiliation_text,m.status,g.label,g.id organization_id,json_extract(m.result_json,'$.referenceVersion') reference_version FROM collaborator_affiliation_observations o JOIN collaborator_affiliation_matches m ON m.observation_id=o.id LEFT JOIN collaborator_organizations g ON g.id=m.organization_id AND g.reference_version=COALESCE(json_extract(m.result_json,'$.referenceVersion'),'user-supplied') WHERE o.author_list_id=? AND m.rule=? AND m.node_id IS NOT NULL ${nodeId === "nichd" ? "" : "AND m.node_id=?"} ORDER BY o.author_position,o.affiliation_position`,
     )
     .all(
       ...(nodeId === "nichd"
@@ -125,6 +126,6 @@ export function collaboratorPaperEvidence(db, workId, nodeId) {
     organization: r.organization_id
       ? { id: r.organization_id, label: r.label }
       : null,
-    referenceVersion: "2.14",
+    referenceVersion: r.reference_version || "user-supplied",
   }));
 }

@@ -772,7 +772,7 @@ export function mountCollaboratorMap(
         meta.corpus.toLocaleString() +
         " eligible NICHD-linked papers were reviewed; " +
         meta.sourcePapers.toLocaleString() +
-        " included an external author affiliation. Paper-to-destination links update locally when library metadata changes, using the Research Organization Registry (ROR) v2.14, released October 6, 2026. No AI or online geocoding is used. Ambiguous and unlocated affiliations stay omitted. Arches count distinct papers; co-occurring affiliations do not establish direct person-to-person relationships. Country perimeter placement is directional and schematic.";
+        " included an external author affiliation. Paper-to-destination links update locally when library metadata changes, using the configured Research Organization Registry (ROR) reference. No AI or online geocoding is used. Ambiguous and unlocated affiliations stay omitted. Arches count distinct papers; co-occurring affiliations do not establish direct person-to-person relationships. Country perimeter placement is directional and schematic.";
       const resize = new ResizeObserver(drawArcs);
       resize.observe(frame);
       window.addEventListener("resize", drawArcs, { signal: events.signal });
